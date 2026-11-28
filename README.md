@@ -4,6 +4,8 @@
 
 It is a Windows front end for [**CleanYourTV**](https://github.com/Gathin23/cleanyourtv), which does all the real work. This repo adds the part that Windows users normally have to do by hand: installing Python, a JDK, the Android SDK, cloning the project, picking the right package list for your TV, and running the steps in the right order.
 
+![https://github.com/MrrZed0/CleanYourTV2/blob/main/20261128_150431.png?raw=true](https://github.com/MrrZed0/CleanYourTV2/blob/main/20261128_150431.png?raw=true)
+
 ![Platform](https://img.shields.io/badge/platform-Windows%2010%20%2F%2011-0078D6)
 ![Shell](https://img.shields.io/badge/shell-batch%20%2B%20PowerShell%205.1-5391FE)
 ![Root](https://img.shields.io/badge/root-not%20required-success)
